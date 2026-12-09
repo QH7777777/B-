@@ -1,0 +1,7 @@
+Keil/Objects/
+Keil/Listings/
+Keil/*.uvoptx
+Keil/*.uvguix.*
+Keil/*.log
+**/__pycache__/
+*.pyc
